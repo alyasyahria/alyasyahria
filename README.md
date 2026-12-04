@@ -1,4 +1,3 @@
-
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=3500&pause=1000&color=F24E1E&center=true&vCenter=true&width=500&lines=Software+Engineering+Student;UI/UX+Enthusiast" alt="Typing Animation" />
 </div>
