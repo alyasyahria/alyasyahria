@@ -34,5 +34,3 @@
 </p>
 
 <a href="https://github.com/alyasyahria">GitHub</a>
-
-<p align="center"><sub>alyasyahria · Indie hacker profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=alyasyahria">GitSkins</a></sub></p>
